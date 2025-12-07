@@ -1,0 +1,19 @@
+body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Ubuntu,Cantarell,'Helvetica Neue',Arial,sans-serif;background:#f7f7fb;color:#222;margin:0}
+.container{max-width:980px;margin:40px auto;padding:0 20px}
+h1{margin:0 0 16px}
+h2{margin:24px 0 12px}
+.form-section{background:#fff;border:1px solid #e5e7eb;border-radius:8px;padding:16px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+label{display:block;font-size:14px;color:#555;margin-bottom:4px}
+input{width:100%;padding:8px;border:1px solid #d1d5db;border-radius:6px}
+.actions{margin-top:12px;display:flex;gap:8px}
+button{padding:8px 14px;border:none;border-radius:6px;background:#2563eb;color:#fff;cursor:pointer}
+button#reset-btn{background:#6b7280}
+.error{color:#b91c1c}
+
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e5e7eb;border-radius:8px;overflow:hidden}
+th,td{padding:10px;border-bottom:1px solid #e5e7eb}
+th{background:#f3f4f6;text-align:left}
+tr:hover{background:#fafafa}
+.action-link{color:#2563eb;cursor:pointer;margin-right:8px}
+.action-link.delete{color:#b91c1c}
